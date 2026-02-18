@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grandjunctiontreeservice.com/sitemap.xml
